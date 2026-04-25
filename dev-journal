@@ -1,0 +1,11 @@
+daily-log/
+ ├── README.md
+ ├── logs/
+ │    ├── 2026-04-26.md
+ │    ├── 2026-04-27.md
+ └── resources.md
+## 2026-04-26
+- Learned: basic Git commands
+- Practiced: 10 math problems
+- Watched: JavaScript tutorial (arrays)
+- Note: need to revise loops
